@@ -20,6 +20,11 @@ Date: 2026-12-03
 
 Accepted
 
+*Amended by
+[ADR 0110](0110-apply-a-central-manifest-to-repositories-that-opt-in.md),
+which lets a central manifest repository apply to the repositories of its org
+that list it in their repo-level `FULLSEND_FOREIGN_INSTALLER_REPOS` variable.*
+
 <!-- ADRs are point-in-time records, but not fully frozen after acceptance.
      Minor annotations are welcome: cross-references to related ADRs, short
      notes linking to newer decisions, or clarifying remarks. However, do not
